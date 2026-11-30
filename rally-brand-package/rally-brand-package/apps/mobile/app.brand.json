@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "Rally",
+    "slug": "rally",
+    "scheme": "rally",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "icon": "./assets/icons/ios/icon-1024.png",
+    "ios": {
+      "bundleIdentifier": "com.example.rally",
+      "supportsTablet": true,
+      "icon": {
+        "light": "./assets/icons/ios/icon-1024.png",
+        "dark": "./assets/icons/ios/icon-1024-dark.png",
+        "tinted": "./assets/icons/ios/icon-1024-tinted.png"
+      }
+    },
+    "android": {
+      "package": "com.example.rally",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icons/android/adaptive-foreground.png",
+        "backgroundImage": "./assets/icons/android/adaptive-background.png",
+        "monochromeImage": "./assets/icons/android/adaptive-monochrome.png",
+        "backgroundColor": "#0F9D8F"
+      }
+    },
+    "web": {
+      "favicon": "./assets/icons/web/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash/splash-icon-light.png",
+          "imageWidth": 120,
+          "resizeMode": "contain",
+          "backgroundColor": "#FBF7F0",
+          "dark": {
+            "image": "./assets/splash/splash-icon-dark.png",
+            "backgroundColor": "#032B27"
+          }
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icons/android/notification-icon-96.png",
+          "color": "#0F9D8F"
+        }
+      ],
+      [
+        "expo-font",
+        {
+          "fonts": []
+        }
+      ]
+    ]
+  }
+}

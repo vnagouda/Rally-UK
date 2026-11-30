@@ -1,0 +1,54 @@
+{
+  "name": "@sportsapp/ui-tokens",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "test": "npm run build && node --test test/tokens.test.ts"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./colors": {
+      "types": "./dist/colors.d.ts",
+      "import": "./dist/colors.js",
+      "default": "./dist/colors.js"
+    },
+    "./typography": {
+      "types": "./dist/typography.d.ts",
+      "import": "./dist/typography.js",
+      "default": "./dist/typography.js"
+    },
+    "./radii": {
+      "types": "./dist/radii.d.ts",
+      "import": "./dist/radii.js",
+      "default": "./dist/radii.js"
+    },
+    "./elevations": {
+      "types": "./dist/elevations.d.ts",
+      "import": "./dist/elevations.js",
+      "default": "./dist/elevations.js"
+    },
+    "./motion": {
+      "types": "./dist/motion.d.ts",
+      "import": "./dist/motion.js",
+      "default": "./dist/motion.js"
+    },
+    "./tailwind": {
+      "types": "./dist/tailwind.d.ts",
+      "import": "./dist/tailwind.js",
+      "default": "./dist/tailwind.js"
+    }
+  },
+  "devDependencies": {
+    "@sportsapp/config": "*",
+    "typescript": "^5.7.3"
+  }
+}

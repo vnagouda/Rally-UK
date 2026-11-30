@@ -1,0 +1,33 @@
+{
+  "name": "sportsapp-uk",
+  "private": true,
+  "engines": {
+    "node": ">=24.18.0",
+    "npm": ">=10.9.0"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run --workspaces --if-present build",
+    "typecheck": "npm run --workspaces --if-present typecheck",
+    "lint": "npm run --workspaces --if-present lint",
+    "test": "npm run --workspaces --if-present test",
+    "test:e2e": "node --no-warnings --experimental-strip-types tests/e2e/runner.ts",
+    "test:shared": "npm test --workspace=@sportsapp/shared",
+    "test:api": "npm test --workspace=api",
+    "dev:api": "npm run --workspace=api start:dev",
+    "dev:worker": "npm run --workspace=api start:worker",
+    "dev:mobile": "npm run --workspace=mobile start",
+    "db:migrate": "node apps/api/scripts/db-migrate.mjs"
+  },
+  "overrides": {
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "expo": "~58.1.0",
+    "react-native-gesture-handler": "~3.3.0",
+    "react-native-reanimated": "4.7.1",
+    "react-native-worklets": "0.13.0"
+  }
+}

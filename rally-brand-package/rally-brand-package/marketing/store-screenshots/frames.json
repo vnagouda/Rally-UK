@@ -1,0 +1,266 @@
+{
+  "iphone-6.9": {
+    "width": 1290,
+    "height": 2796,
+    "frames": {
+      "iphone-6.9-frame-1-book-a-court": {
+        "screen": {
+          "x": 158,
+          "y": 643,
+          "width": 974,
+          "height": 2153,
+          "cornerRadius": 90
+        },
+        "headline": "Book a court in seconds"
+      },
+      "iphone-6.9-frame-2-games-your-level": {
+        "screen": {
+          "x": 158,
+          "y": 643,
+          "width": 974,
+          "height": 2153,
+          "cornerRadius": 90
+        },
+        "headline": "Games that fit your level"
+      },
+      "iphone-6.9-frame-3-split-the-cost": {
+        "screen": {
+          "x": 158,
+          "y": 643,
+          "width": 974,
+          "height": 2153,
+          "cornerRadius": 90
+        },
+        "headline": "Split the cost, not the hassle"
+      },
+      "iphone-6.9-frame-4-know-your-players": {
+        "screen": {
+          "x": 158,
+          "y": 643,
+          "width": 974,
+          "height": 2153,
+          "cornerRadius": 90
+        },
+        "headline": "Know who you are playing with"
+      },
+      "iphone-6.9-frame-5-every-club": {
+        "screen": {
+          "x": 158,
+          "y": 643,
+          "width": 974,
+          "height": 2153,
+          "cornerRadius": 90
+        },
+        "headline": "Every club, one app"
+      },
+      "iphone-6.9-frame-6-your-bookings": {
+        "screen": {
+          "x": 158,
+          "y": 643,
+          "width": 974,
+          "height": 2153,
+          "cornerRadius": 90
+        },
+        "headline": "Your bookings, sorted"
+      }
+    }
+  },
+  "iphone-6.5": {
+    "width": 1242,
+    "height": 2688,
+    "frames": {
+      "iphone-6.5-frame-1-book-a-court": {
+        "screen": {
+          "x": 152,
+          "y": 619,
+          "width": 938,
+          "height": 2069,
+          "cornerRadius": 86
+        },
+        "headline": "Book a court in seconds"
+      },
+      "iphone-6.5-frame-2-games-your-level": {
+        "screen": {
+          "x": 152,
+          "y": 619,
+          "width": 938,
+          "height": 2069,
+          "cornerRadius": 86
+        },
+        "headline": "Games that fit your level"
+      },
+      "iphone-6.5-frame-3-split-the-cost": {
+        "screen": {
+          "x": 152,
+          "y": 619,
+          "width": 938,
+          "height": 2069,
+          "cornerRadius": 86
+        },
+        "headline": "Split the cost, not the hassle"
+      },
+      "iphone-6.5-frame-4-know-your-players": {
+        "screen": {
+          "x": 152,
+          "y": 619,
+          "width": 938,
+          "height": 2069,
+          "cornerRadius": 86
+        },
+        "headline": "Know who you are playing with"
+      },
+      "iphone-6.5-frame-5-every-club": {
+        "screen": {
+          "x": 152,
+          "y": 619,
+          "width": 938,
+          "height": 2069,
+          "cornerRadius": 86
+        },
+        "headline": "Every club, one app"
+      },
+      "iphone-6.5-frame-6-your-bookings": {
+        "screen": {
+          "x": 152,
+          "y": 619,
+          "width": 938,
+          "height": 2069,
+          "cornerRadius": 86
+        },
+        "headline": "Your bookings, sorted"
+      }
+    }
+  },
+  "ipad-13": {
+    "width": 2064,
+    "height": 2752,
+    "frames": {
+      "ipad-13-frame-1-book-a-court": {
+        "screen": {
+          "x": 447,
+          "y": 698,
+          "width": 1169,
+          "height": 2054,
+          "cornerRadius": 108
+        },
+        "headline": "Book a court in seconds"
+      },
+      "ipad-13-frame-2-games-your-level": {
+        "screen": {
+          "x": 447,
+          "y": 698,
+          "width": 1169,
+          "height": 2054,
+          "cornerRadius": 108
+        },
+        "headline": "Games that fit your level"
+      },
+      "ipad-13-frame-3-split-the-cost": {
+        "screen": {
+          "x": 447,
+          "y": 698,
+          "width": 1169,
+          "height": 2054,
+          "cornerRadius": 108
+        },
+        "headline": "Split the cost, not the hassle"
+      },
+      "ipad-13-frame-4-know-your-players": {
+        "screen": {
+          "x": 447,
+          "y": 698,
+          "width": 1169,
+          "height": 2054,
+          "cornerRadius": 108
+        },
+        "headline": "Know who you are playing with"
+      },
+      "ipad-13-frame-5-every-club": {
+        "screen": {
+          "x": 447,
+          "y": 698,
+          "width": 1169,
+          "height": 2054,
+          "cornerRadius": 108
+        },
+        "headline": "Every club, one app"
+      },
+      "ipad-13-frame-6-your-bookings": {
+        "screen": {
+          "x": 447,
+          "y": 698,
+          "width": 1169,
+          "height": 2054,
+          "cornerRadius": 108
+        },
+        "headline": "Your bookings, sorted"
+      }
+    }
+  },
+  "android-phone": {
+    "width": 1080,
+    "height": 1920,
+    "frames": {
+      "android-phone-frame-1-book-a-court": {
+        "screen": {
+          "x": 132,
+          "y": 507,
+          "width": 816,
+          "height": 1413,
+          "cornerRadius": 75
+        },
+        "headline": "Book a court in seconds"
+      },
+      "android-phone-frame-2-games-your-level": {
+        "screen": {
+          "x": 132,
+          "y": 507,
+          "width": 816,
+          "height": 1413,
+          "cornerRadius": 75
+        },
+        "headline": "Games that fit your level"
+      },
+      "android-phone-frame-3-split-the-cost": {
+        "screen": {
+          "x": 132,
+          "y": 507,
+          "width": 816,
+          "height": 1413,
+          "cornerRadius": 75
+        },
+        "headline": "Split the cost, not the hassle"
+      },
+      "android-phone-frame-4-know-your-players": {
+        "screen": {
+          "x": 132,
+          "y": 507,
+          "width": 816,
+          "height": 1413,
+          "cornerRadius": 75
+        },
+        "headline": "Know who you are playing with"
+      },
+      "android-phone-frame-5-every-club": {
+        "screen": {
+          "x": 132,
+          "y": 507,
+          "width": 816,
+          "height": 1413,
+          "cornerRadius": 75
+        },
+        "headline": "Every club, one app"
+      },
+      "android-phone-frame-6-your-bookings": {
+        "screen": {
+          "x": 132,
+          "y": 507,
+          "width": 816,
+          "height": 1413,
+          "cornerRadius": 75
+        },
+        "headline": "Your bookings, sorted"
+      }
+    }
+  }
+}

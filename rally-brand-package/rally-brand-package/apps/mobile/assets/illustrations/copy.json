@@ -1,0 +1,97 @@
+{
+  "empty-no-games-nearby": {
+    "headline": "No games nearby yet",
+    "body": "Nobody has opened a game near you, so book a court and start one.",
+    "button": "Book a court"
+  },
+  "empty-no-bookings": {
+    "headline": "No bookings yet",
+    "body": "Your upcoming courts will show here once you have booked.",
+    "button": "Find a court"
+  },
+  "empty-no-courts-free": {
+    "headline": "No courts free then",
+    "body": "Every court is taken at that time, so try another slot or day.",
+    "button": "Change time"
+  },
+  "empty-no-search-results": {
+    "headline": "Nothing matches that",
+    "body": "Try a different postcode, club name or date.",
+    "button": "Clear filters"
+  },
+  "empty-no-notifications": {
+    "headline": "All quiet for now",
+    "body": "We will let you know when a game or booking needs you.",
+    "button": "Browse games"
+  },
+  "empty-no-players-yet": {
+    "headline": "No players yet",
+    "body": "Share your game so others at your level can join.",
+    "button": "Share game"
+  },
+  "error-payment-failed": {
+    "headline": "Payment did not go through",
+    "body": "You have not been charged, so check your card and try again.",
+    "button": "Try again"
+  },
+  "error-slot-taken": {
+    "headline": "That slot just went",
+    "body": "Someone booked it a moment ago and you have not been charged.",
+    "button": "See other slots"
+  },
+  "error-offline": {
+    "headline": "You are offline",
+    "body": "Check your connection and we will pick up where you left off.",
+    "button": "Retry"
+  },
+  "error-generic": {
+    "headline": "Something went wrong",
+    "body": "That one is on us, so please try again in a moment.",
+    "button": "Try again"
+  },
+  "error-location-off": {
+    "headline": "Location is switched off",
+    "body": "Turn it on to see courts near you, or search by postcode.",
+    "button": "Open settings"
+  },
+  "error-session-expired": {
+    "headline": "Please sign in again",
+    "body": "You were signed out to keep your account safe.",
+    "button": "Sign in"
+  },
+  "success-booking-confirmed": {
+    "headline": "Court booked",
+    "body": "Your confirmation is in My Bookings and on its way by email.",
+    "button": "View booking"
+  },
+  "success-game-created": {
+    "headline": "Your game is live",
+    "body": "Players at your level can now find it and join.",
+    "button": "Share game"
+  },
+  "success-rating-sent": {
+    "headline": "Thanks for rating",
+    "body": "Your feedback keeps levels fair for everyone.",
+    "button": "Done"
+  },
+  "success-refund-processed": {
+    "headline": "Refund on its way",
+    "body": "It should reach your account within 5 to 10 working days.",
+    "button": "Back to bookings"
+  },
+  "onboarding-find-a-court": {
+    "headline": "Find a court fast",
+    "body": "See live availability at clubs near you and book in seconds.",
+    "button": "Next"
+  },
+  "onboarding-join-a-game": {
+    "headline": "Join games at your level",
+    "body": "Pick a game, pay your share and turn up to play.",
+    "button": "Next"
+  },
+  "onboarding-play-and-rate": {
+    "headline": "Play, then rate",
+    "body": "Rate the players you meet so everyone gets better matches.",
+    "button": "Get started"
+  }
+}

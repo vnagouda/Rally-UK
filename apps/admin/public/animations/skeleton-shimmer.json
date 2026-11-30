@@ -1,0 +1,13 @@
+{
+  "base": "#E6F6F4",
+  "block": "#C5ECE7",
+  "highlight": "#FFFFFF",
+  "highlightOpacity": 0.7,
+  "angleDeg": 20,
+  "sweepMs": 1400,
+  "bandWidthFractionOfCard": 0.4,
+  "easing": "ease-in-out (quad)",
+  "cornerRadius": 24,
+  "reducedMotion": "no sweep, static blocks",
+  "component": "src/components/SkeletonCard.tsx"
+}

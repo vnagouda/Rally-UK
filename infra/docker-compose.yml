@@ -1,0 +1,60 @@
+services:
+  postgres:
+    image: postgis/postgis:16-3.4
+    container_name: rally-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-rally}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-rally_dev_password}
+      POSTGRES_DB: ${POSTGRES_DB:-rally}
+    ports:
+      - "5432:5432"
+    volumes:
+      - rally_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-rally} -d ${POSTGRES_DB:-rally}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7.4-alpine
+    container_name: rally-redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    volumes:
+      - rally_redisdata:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  floci:
+    image: floci/floci:latest
+    container_name: rally-floci
+    restart: unless-stopped
+    ports:
+      - "4566:4566"
+    environment:
+      SERVICES: s3,ses,secretsmanager
+      DEFAULT_REGION: eu-west-2
+    volumes:
+      - rally_flocidata:/data
+
+  mailpit:
+    image: axllent/mailpit:v1.21
+    container_name: rally-mailpit
+    restart: unless-stopped
+    ports:
+      - "1025:1025" # SMTP
+      - "8025:8025" # Web UI
+    environment:
+      MP_MAX_MESSAGES: 500
+
+volumes:
+  rally_pgdata:
+  rally_redisdata:
+  rally_flocidata:
+

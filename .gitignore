@@ -1,0 +1,66 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Production / builds
+dist/
+build/
+.expo/
+.next/
+out/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+google-services.json
+GoogleService-Info.plist
+*credentials*.json
+*service-account*.json
+
+# Local runtime state & databases
+.data/
+apps/api/.data/
+*.sqlite
+*.db
+
+# Local agent/tooling & raw archives
+.claude/
+.agents/
+rally-brand-package.zip
+
+# Logs and debug
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Testing & Coverage
+coverage/
+.nyc_output/
+
+# OS and IDE
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+.idea/
+*.swp
+*.swo
+.claude/*.local.json
+
+# Temporary data & caches
+.turbo/
+.cache/
+.drizzle/
+tmp/
+
+# Agent coordination metadata
+.agents/

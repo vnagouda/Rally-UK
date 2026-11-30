@@ -1,0 +1,98 @@
+{
+  "expo": {
+    "name": "Rally",
+    "slug": "rally",
+    "version": "1.0.0",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "orientation": "portrait",
+    "icon": "./assets/icons/ios/icon-1024.png",
+    "scheme": "rally",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "com.example.rally",
+      "supportsTablet": true,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSLocationWhenInUseUsageDescription": "Rally uses your location to find badminton clubs and open games near you.",
+        "NSCameraUsageDescription": "Rally uses your camera to take a profile photo.",
+        "NSPhotoLibraryUsageDescription": "Rally uses your photo library to choose a profile photo."
+      },
+      "privacyManifests": {
+        "NSPrivacyAccessedAPITypes": [
+          {
+            "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults",
+            "NSPrivacyAccessedAPITypeReasons": ["CA92.1"]
+          },
+          {
+            "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryFileTimestamp",
+            "NSPrivacyAccessedAPITypeReasons": ["C617.1"]
+          }
+        ]
+      },
+      "config": {
+        "googleMapsApiKey": ""
+      },
+      "icon": {
+        "light": "./assets/icons/ios/icon-1024.png",
+        "dark": "./assets/icons/ios/icon-1024-dark.png",
+        "tinted": "./assets/icons/ios/icon-1024-tinted.png"
+      }
+    },
+    "android": {
+      "package": "com.example.rally",
+      "softwareKeyboardLayoutMode": "resize",
+      "config": {
+        "googleMaps": {
+          "apiKey": ""
+        }
+      },
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icons/android/adaptive-foreground.png",
+        "backgroundImage": "./assets/icons/android/adaptive-background.png",
+        "monochromeImage": "./assets/icons/android/adaptive-monochrome.png",
+        "backgroundColor": "#EA580C"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/icons/web/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash/splash-icon-light.png",
+          "imageWidth": 120,
+          "resizeMode": "contain",
+          "backgroundColor": "#F5F5F7",
+          "dark": {
+            "image": "./assets/splash/splash-icon-dark.png",
+            "backgroundColor": "#18181B"
+          }
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icons/android/notification-icon-96.png",
+          "color": "#EA580C"
+        }
+      ],
+      [
+        "expo-font",
+        {
+          "fonts": []
+        }
+      ],
+      "expo-status-bar"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
