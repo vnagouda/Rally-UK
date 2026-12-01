@@ -16,9 +16,9 @@
 
 If you play badminton regularly in the UK, you know the routine by heart:
 
-1. You open a dated club booking portal designed in the early 2000s just to see if a court is free at 19:00.
-2. You pay for the whole court upfront, then paste a message into three different WhatsApp groups: *"Anyone free Wednesday 7pm? Need 2 more for doubles."*
-3. You spend the next 24 hours juggling half-commitments, chasing £6.50 bank transfers, wondering whether the new joiner is a beginner or a county-league player, and absorbing the cost yourself when someone drops out an hour before the first serve.
+1. You open a dated club booking portal designed in the early 2000s just to check whether a court is free at 19:00.
+2. You pay for the entire court upfront, then paste a message into three different WhatsApp groups: *"Anyone free Wednesday 7pm? Need 2 more for doubles."*
+3. You spend the next 24 hours juggling half-commitments, chasing £6.50 bank transfers, wondering whether a new joiner is a beginner or a county-league player, and absorbing the cost yourself when someone drops out an hour before the first serve.
 
 Badminton is one of the most played indoor racquet sports in Britain, yet players are still duct-taping together legacy booking tables, chat groups, and manual IOUs just to get a balanced game of four.
 
@@ -28,11 +28,11 @@ Badminton is one of the most played indoor racquet sports in Britain, yet player
 
 ## Why Wimbledon Racquets & Fitness Club (WRFC)?
 
-Rather than launching as an empty marketplace across fifty venues with no liquidity, Rally is built around a focused, high-density pilot at **Wimbledon Racquets & Fitness Club (WRFC)** in South West London.
+Rather than launching as an empty marketplace across fifty venues with no liquidity, Rally is built around a focused, high-density pilot at **Wimbledon Racquets & Fitness Club (WRFC)** in South West London (SW19).
 
 - **Dedicated Badminton Heartbeat:** WRFC runs **7 dedicated indoor badminton courts** with an active mix of club members and local players — the exact density needed for reliable, same-week matchmaking.
-- **Real Club Economics:** WRFC operates member vs. non-member pricing, peak and off-peak tariffs, multi-duration slots (40, 60, 90, and 120 minutes), booking windows, and cancellation policies. Designing Rally directly around WRFC's real-world rules ensures the platform respects how British racquet clubs actually run.
-- **Zero-Friction Club Transition:** Replacing legacy MyCourts workflows shouldn't force a club to give up control. With Rally, WRFC keeps **100% direct Stripe settlement** to its own club account, instant member verification via its existing membership roster, live court-block controls for league nights and maintenance, and full visibility over every court on its Day Sheet.
+- **Real Club Economics:** WRFC operates member vs. non-member pricing (£10/hr member vs. £26/hr visitor), peak and off-peak tariffs, multi-duration slots (40, 60, 90, and 120 minutes), advance booking windows, and tiered cancellation policies. Designing Rally directly around WRFC's real-world rules ensures the platform respects how British racquet clubs actually run.
+- **Zero-Friction Club Transition:** Replacing legacy MyCourts workflows shouldn't force a club to give up control. With Rally, WRFC keeps **100% direct Stripe settlement** to its own club account, instant member verification via its existing membership roster, live court-block controls for league nights and maintenance, and real-time visibility over all 7 courts on its Day Sheet.
 
 ---
 
@@ -42,19 +42,19 @@ Rather than launching as an empty marketplace across fifty venues with no liquid
   <table>
     <tr>
       <td align="center" width="33%">
-        <img src="apps/mobile/assets/illustrations/onboarding-find-a-court.png" alt="Book a Court" width="180" /><br/>
+        <img src="apps/mobile/assets/illustrations/onboarding-find-a-court.png" alt="Book a Court" width="170" /><br/>
         <strong>1. Book a Real Court</strong><br/>
-        <sub>Pick a court &amp; time at WRFC with live member pricing and instant 10-minute checkout hold.</sub>
+        <sub>Pick a court &amp; time at WRFC with live member pricing and an instant 10-minute checkout hold.</sub>
       </td>
       <td align="center" width="33%">
-        <img src="apps/mobile/assets/illustrations/onboarding-join-a-game.png" alt="Open & Split" width="180" /><br/>
+        <img src="apps/mobile/assets/illustrations/onboarding-join-a-game.png" alt="Open & Split" width="170" /><br/>
         <strong>2. Open to Players</strong><br/>
         <sub>Keep it private or open spare spots to skill-matched players. Joiners pay their share in-app.</sub>
       </td>
       <td align="center" width="33%">
-        <img src="apps/mobile/assets/illustrations/onboarding-play-and-rate.png" alt="Play & Rate" width="180" /><br/>
+        <img src="apps/mobile/assets/illustrations/onboarding-play-and-rate.png" alt="Play & Rate" width="170" /><br/>
         <strong>3. Play, Rate &amp; Repeat</strong><br/>
-        <sub>Turn up with your court entry PIN, play a balanced match, and build your community skill &amp; reliability profile.</sub>
+        <sub>Turn up with your court entry PIN, play a balanced match, and build your skill &amp; reliability profile.</sub>
       </td>
     </tr>
   </table>
@@ -62,51 +62,92 @@ Rather than launching as an empty marketplace across fifty venues with no liquid
 
 ---
 
-## Inside the App
+## Inside the Player Mobile App (iOS & Android)
 
-### 1. Live Court Booking & Instant "Open to Players"
-Browse WRFC's 7 courts by date and duration (40m, 60m, 90m, 120m) with live member rates automatically applied. A 10-minute checkout hold protects your slot while you review the cancellation policy — and with a single toggle, you can turn your booking into an open singles or doubles game before you even finish paying.
+### Welcome, Home & Interactive SW19 Venue Discovery
+Sign in seamlessly with Apple, Google, or UK mobile verification. The Home experience surfaces open games matched to your playing level, quick one-tap WRFC court booking, and a branded SW19 Wimbledon map showing live hourly pricing and directions.
 
 <p align="center">
   <table>
     <tr>
       <td align="center" width="33%">
-        <img src="docs/assets/screenshots/01-wrfc-court-slots.png" alt="WRFC Live Court Availability" width="240" /><br/>
-        <sub><strong>WRFC Live Court Grid</strong><br/>Member rates &amp; 40–120 min durations</sub>
+        <img src="docs/assets/screenshots/mobile-01-welcome.png" alt="Rally Welcome and Multi-Provider Sign In" width="230" /><br/>
+        <sub><strong>Multi-Provider Sign-In</strong><br/>Apple, Google &amp; UK Phone OTP</sub>
       </td>
       <td align="center" width="33%">
-        <img src="docs/assets/screenshots/02-checkout-open-to-players.png" alt="Checkout and Open to Players" width="240" /><br/>
-        <sub><strong>10-Min Hold &amp; Open Toggle</strong><br/>Turn any court into a shared game</sub>
+        <img src="docs/assets/screenshots/mobile-02-home.png" alt="Rally Home Screen with Apricot Silk-Wave Hero" width="230" /><br/>
+        <sub><strong>Personalised Home</strong><br/>Level-matched games &amp; instant WRFC booking</sub>
       </td>
       <td align="center" width="33%">
-        <img src="docs/assets/screenshots/03-booking-confirmed.png" alt="Booking Confirmed with Entry PIN" width="240" /><br/>
-        <sub><strong>Confirmed &amp; Live</strong><br/>Court entry PIN + shareable game link</sub>
+        <img src="docs/assets/screenshots/mobile-03-book-map.png" alt="Find and Book Courts on Branded SW19 Map" width="230" /><br/>
+        <sub><strong>Branded Venue Map</strong><br/>Live club pins, rates &amp; directions</sub>
       </td>
     </tr>
   </table>
 </p>
 
-### 2. Skill-Matched Discovery, Court Diagram & Safe Coordination
-Players browse open games filtered by their skill band (Levels 1–7), format (singles or doubles), and join mode (**Instant Join** or **Host Approval**). Every game card shows the live court layout, confirmed players, host reliability score, and exact per-player share. Once confirmed, participants unlock a private **Game Message Board** that automatically strips personal contact details and closes 24 hours after the match.
+### Live 7-Court Booking, "Open to Players", Matchmaking & Player Profile
+Select any WRFC court and duration (40–120 mins) with a 10-minute hold while you review cancellation rules. Toggle **Open to players** at checkout to turn your booking into a shared match, explore live court diagrams with transparent per-player splits, and track your skill level, reliability badge, and WRFC membership from your profile.
 
 <p align="center">
   <table>
     <tr>
       <td align="center" width="25%">
-        <img src="docs/assets/screenshots/04-open-games-feed.png" alt="Open Games Feed" width="200" /><br/>
-        <sub><strong>Open Games Feed</strong><br/>Level-matched &amp; transparent splits</sub>
+        <img src="docs/assets/screenshots/mobile-04-wrfc-slots.png" alt="WRFC Live 7-Court Slot Grid" width="195" /><br/>
+        <sub><strong>7-Court Live Grid</strong><br/>Real-time slots &amp; durations</sub>
       </td>
       <td align="center" width="25%">
-        <img src="docs/assets/screenshots/05-game-detail-court-diagram.png" alt="Game Detail and Court Diagram" width="200" /><br/>
-        <sub><strong>Live Court Diagram</strong><br/>See open spots &amp; share links</sub>
+        <img src="docs/assets/screenshots/mobile-05-checkout.png" alt="Review and Pay with 10-Minute Hold and Open to Players Toggle" width="195" /><br/>
+        <sub><strong>Hold &amp; Open Toggle</strong><br/>10-min hold + shared game setup</sub>
       </td>
       <td align="center" width="25%">
-        <img src="docs/assets/screenshots/06-game-message-board.png" alt="Game Message Board" width="200" /><br/>
-        <sub><strong>Participant-Only Chat</strong><br/>Safety-filtered shuttle coordination</sub>
+        <img src="docs/assets/screenshots/mobile-06-game-detail.png" alt="Open Game Detail with Live Court Diagram" width="195" /><br/>
+        <sub><strong>Live Court Diagram</strong><br/>Confirmed players &amp; open spots</sub>
       </td>
       <td align="center" width="25%">
-        <img src="docs/assets/screenshots/07-wrfc-member-card.png" alt="WRFC Digital Member Card" width="200" /><br/>
-        <sub><strong>WRFC Member Link</strong><br/>Verified club rate &amp; digital pass</sub>
+        <img src="docs/assets/screenshots/mobile-07-profile.png" alt="Player Profile with Skill Level and Reliability" width="195" /><br/>
+        <sub><strong>Player Identity</strong><br/>Skill level, reliability &amp; WRFC pass</sub>
+      </td>
+    </tr>
+  </table>
+</p>
+
+---
+
+## Inside the Club & Platform Admin Portal
+
+Built specifically for club managers, reception teams, and multi-club operators, the Rally Operations Portal gives WRFC complete control over courts, tariffs, members, and payouts in one clean web console.
+
+### Live 7-Court Day Sheet
+Real-time schedule across Courts 1–7 in `Europe/London` time with 30-second live sync, instant booking slide-overs, and visual colour-coding for private bookings, open matchmaking games, club blocks, and external MyCourts allocations.
+
+<p align="center">
+  <img src="docs/assets/screenshots/admin-01-daysheet.png" alt="Rally Club Admin — A03 Day Sheet across 7 WRFC Courts" width="96%" />
+</p>
+
+### Courts, Pricing Rules, Member Roster Sync & Financial Reports
+Configure every court's surface and availability, verify 100% pricing-rule coverage across member and visitor tiers, bulk-import club membership CSV rosters for automatic member pricing, and export reconciliation reports.
+
+<p align="center">
+  <table>
+    <tr>
+      <td align="center" width="50%">
+        <img src="docs/assets/screenshots/admin-02-courts.png" alt="Club Admin — Courts and Facilities Management" width="100%" /><br/>
+        <sub><strong>A06 Courts &amp; Facilities</strong> — Manage all 7 indoor courts &amp; lighting/surface metadata</sub>
+      </td>
+      <td align="center" width="50%">
+        <img src="docs/assets/screenshots/admin-03-pricing.png" alt="Club Admin — Pricing Rules and Coverage Check" width="100%" /><br/>
+        <sub><strong>A08 Pricing Rules</strong> — Peak/off-peak &amp; member/visitor tariffs with 100% coverage check</sub>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="50%">
+        <img src="docs/assets/screenshots/admin-04-memberships.png" alt="Club Admin — Club Memberships and CSV Import" width="100%" /><br/>
+        <sub><strong>A11 Memberships &amp; CSV Sync</strong> — Auto-verify WRFC members from club roster</sub>
+      </td>
+      <td align="center" width="50%">
+        <img src="docs/assets/screenshots/admin-05-reports.png" alt="Club Admin — Reports and Financial Summary" width="100%" /><br/>
+        <sub><strong>A13 Reports &amp; Payouts</strong> — Court utilisation, revenue &amp; CSV accounting export</sub>
       </td>
     </tr>
   </table>
@@ -117,7 +158,7 @@ Players browse open games filtered by their skill band (Levels 1–7), format (s
 ## Core Product Workflows
 
 ### Workflow 1 — Court Booking, Double-Booking Protection & Opening a Game
-No game can ever exist on Rally without a paid, confirmed court behind it. Concurrent booking attempts are serialised so two players can never double-book the same court slot.
+No game can ever exist on Rally without a paid, confirmed court behind it. Concurrent booking attempts are serialised atomically so two players can never double-book the same court slot.
 
 ```mermaid
 flowchart LR
@@ -190,21 +231,11 @@ flowchart LR
 
 ---
 
-### Workflow 5 — Club Operations & Multi-Club Architecture
-Alongside the player app, Rally includes a dedicated **Club & Platform Dashboard** built for WRFC receptionists, club managers, and future partner clubs across the UK:
-
-- **Day Sheet & Court Control:** Real-time court grid across all 7 courts, instant court moves, and one-click maintenance or league-night court blocks (with automatic 100% refunds to affected players).
-- **Pricing & Rules Engine:** Configurable peak/off-peak pricing, member vs. non-member tariffs, advance booking windows, daily quotas, and tiered cancellation policies — all in UK local time (`Europe/London`, DST-safe).
-- **Member Roster Sync:** One-click CSV membership import so verified WRFC members automatically unlock member court rates and digital club passes.
-- **Direct Financial Settlement:** Built on Stripe Connect Standard so court revenue settles directly to the club's own bank account with full reconciliation reports.
-
----
-
 ## Trust, Safety & UK Compliance by Design
 
 | Pillar | How Rally Protects Players & Clubs |
 |---|---|
-| **18+ Adult Platform** | Strict 18+ eligibility enforcement at sign-up with a 30-day block on underage attempts. |
+| **18+ Adult Platform** | Strict 18+ eligibility enforcement at sign-up with a 30-day lockout on underage attempts. |
 | **Privacy-First Public Profiles** | Public profiles display only first name and last initial (e.g. *Priya P.*); phone numbers, emails, and links are automatically blocked in game notes and chat. |
 | **Participant-Only Chat** | Game Message Boards are locked exclusively to confirmed players and close automatically 24 hours after the match ends. |
 | **Player Blocking & Safeguarding** | Instant player blocking hides profiles and games mutually; safeguarding reports trigger immediate priority alerts to platform moderators. |
